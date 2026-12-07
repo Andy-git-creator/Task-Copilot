@@ -62,4 +62,4 @@
 
 已使用虚构数据和本机模拟 AI 服务验证连接、草稿生成、编辑、确认、课程作业归属、开关、密钥保护和错误处理，并通过前端构建。尚未使用你的 API 地址或密钥连接真实服务。
 
-接口参考：[OpenAI Chat Completions](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create)。密钥保护参考：[Windows CryptProtectData](https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata)。
+本应用支持兼容 OpenAI Chat Completions 协议的 API，可接入 DeepSeek 等服务商或兼容的本地模型服务。API 地址、模型 ID 和密钥请以所选服务商的官方文档为准。
