@@ -1,0 +1,19 @@
+.timetable-scroll{max-height:76vh;overflow:auto;margin-bottom:20px;border:1px solid var(--ui-line);border-radius:12px;background:var(--ui-surface);scrollbar-gutter:stable}
+:root .schedule-grid.timetable-grid{display:grid;grid-template-columns:64px repeat(var(--day-count),minmax(126px,1fr));gap:0;margin:0;padding-bottom:14px;min-width:950px}
+:root .schedule-grid.timetable-single{grid-template-columns:64px minmax(0,1fr);min-width:0}
+.timetable-head,.timetable-corner{position:sticky;top:0;z-index:3;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px;border-bottom:1px solid var(--ui-line);background:var(--ui-surface);font-size:13px;color:var(--ui-muted)}
+.timetable-corner{left:0;z-index:4;font-size:12px;justify-content:center;padding:8px}
+.timetable-head{border-left:1px solid var(--ui-line)}
+.timetable-head strong{font-weight:600}
+.timetable-head.is-today{background:var(--ui-hover);color:var(--ui-accent)}
+.timetable-axis{position:sticky;left:0;z-index:2;background:var(--ui-surface);font-variant-numeric:tabular-nums}
+.timetable-axis>span{position:absolute;left:0;width:100%;padding:4px 8px;text-align:center;font-size:12px;color:var(--ui-muted);line-height:16px;transform:translateY(-50%)}
+.timetable-axis>span:first-child{transform:none}
+.timetable-day{position:relative;min-width:0;border-left:1px solid var(--ui-line);background:repeating-linear-gradient(to bottom,var(--ui-line) 0,var(--ui-line) 1px,transparent 1px,transparent var(--hour-height))}
+.timetable-day.is-today{background-color:color-mix(in srgb,var(--ui-hover) 35%,transparent)}
+.timetable-empty{display:block;text-align:center;margin-top:35px;font-size:12px;color:var(--ui-muted)}
+:root .schedule-grid.timetable-grid .course-slot{position:absolute;min-height:0;margin:0;padding:10px 9px;gap:5px;overflow:auto;scrollbar-width:thin;border-radius:7px;justify-content:flex-start}
+:root .schedule-grid.timetable-grid .course-slot strong{font-size:16px;font-weight:650;line-height:1.4;overflow-wrap:anywhere;white-space:normal;flex-shrink:0}
+:root .schedule-grid.timetable-grid .course-slot span,:root .schedule-grid.timetable-grid .course-slot small{font-size:13px;line-height:1.4;flex-shrink:0}
+:root .schedule-grid.timetable-grid .course-slot em{font-size:11px;flex-shrink:0}
+:root .schedule-grid.timetable-grid .course-slot:focus-visible{z-index:2;outline-offset:0}

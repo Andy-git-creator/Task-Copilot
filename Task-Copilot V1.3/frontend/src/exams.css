@@ -1,0 +1,24 @@
+.upcoming-panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:hidden}
+.upcoming-item{display:flex;flex-direction:column;gap:8px;min-width:0;padding:18px;text-align:left;border:0;background:transparent;color:var(--ui-text)}
+.upcoming-item:hover{background:var(--ui-raised)}
+.upcoming-item+.upcoming-item{border-left:1px solid var(--ui-line)}
+.upcoming-heading{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--ui-muted)}
+.upcoming-heading>svg:last-child{margin-left:auto;flex:none}
+.upcoming-name{font-size:15px;font-weight:600;line-height:1.5;overflow-wrap:anywhere}
+.upcoming-meta{font-size:12px;line-height:1.6;color:var(--ui-muted);overflow-wrap:anywhere}
+.exam-countdown{font-size:14px;font-weight:600;line-height:1.6;color:var(--ui-accent);font-variant-numeric:tabular-nums}
+.course-exams{margin-top:22px;border-top:1px solid var(--ui-line)}
+:root .course-exams .panel-head{padding:16px 0 8px;border-bottom:0}
+.course-exam-row{display:flex;align-items:center;gap:9px;padding:14px 0;border-bottom:1px solid var(--ui-line)}
+.course-exam-row:last-child{border-bottom:0}
+.course-exam-row>div{flex:1;min-width:0}
+.course-exam-row strong{font-size:14px;font-weight:600;color:var(--ui-text);overflow-wrap:anywhere}
+.course-exam-row p{font-size:12px;line-height:1.6;color:var(--ui-muted);margin:6px 0 0}
+.exam-state{margin-left:9px;font-size:12px;font-weight:400;color:var(--ui-muted)}
+.exam-empty{font-size:13px;color:var(--ui-muted);padding:18px 0}
+:root .modal .exam-form{margin-top:12px;padding:16px;background:var(--ui-raised);border-radius:10px}
+:root .exam-form label{font-size:13px;margin-bottom:14px}
+:root .exam-form input{min-width:0;background:var(--ui-surface)}
+.exam-form .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.exam-form .modal-actions{margin-top:6px}
+@media(max-width:700px){.upcoming-item{padding:14px}.exam-form .form-grid{grid-template-columns:1fr}}

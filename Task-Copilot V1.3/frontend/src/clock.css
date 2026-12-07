@@ -1,0 +1,10 @@
+:root button.home-clock{border:0;background:transparent;border-radius:9px;padding:7px 9px;transition:background .15s,color .15s}
+:root button.home-clock:hover{background:var(--ui-raised);color:var(--ui-text)}
+.fullscreen-clock{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:var(--ui-bg);color:var(--ui-text);padding:32px;user-select:none}
+.clock-face{text-align:center;max-width:100%;padding-bottom:3vh}
+.clock-time{display:block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif;font-size:clamp(48px,17vw,280px);font-weight:550;line-height:1.2;font-variant-numeric:tabular-nums;letter-spacing:-.045em;white-space:nowrap}
+.clock-date{margin-top:20px;font-size:clamp(16px,2vw,30px);line-height:1.6;letter-spacing:.08em;color:var(--ui-muted)}
+.clock-exit{position:absolute;top:24px;right:24px;display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--ui-line);border-radius:50%;background:var(--ui-surface);color:var(--ui-muted)}
+.clock-exit:hover{background:var(--ui-raised);color:var(--ui-text)}
+@media(max-width:700px){.fullscreen-clock{padding:16px}.clock-exit{top:16px;right:16px}.clock-date{letter-spacing:.03em}}
+@media(max-height:380px){.clock-time{font-size:min(17vw,48vh)}.clock-date{margin-top:10px}}
